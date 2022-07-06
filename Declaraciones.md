@@ -1,4 +1,4 @@
-Declaracion de variables:
+## Declaracion de variables:
 
       che (nombreDeVariable) es (valor)
       che (nombreDeVariable) seigual (valor)
@@ -20,7 +20,7 @@ Declaracion de variables:
       messi  => 10
       sueldo => 0
 
-Declaracion de multiples variables:
+## Declaracion de multiples variables:
 
       che (nombreDeVariable) es che (variable_2_name) es ... es (valor)
 
